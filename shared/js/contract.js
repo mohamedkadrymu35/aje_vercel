@@ -574,15 +574,10 @@ function renderBarcode() {
   const isBlocked = currentContract.isBlocked || currentContract.is_blocked || isExpired;
   const addNumber = getContractAddNumber(currentContract);
   const workerName = currentContract.workerName || "";
-  const qrBase = String(
-    window.CONFIG?.PRODUCTION_URL || window.location.origin
-  ).replace(/\/+$/, "");
+  const qrBase = "https://mohamedkadrymu35.github.io/aje_qr/";
 
   const createQrRedirectUrl = (type = "", includeDetails = true) => {
-    const page = type === "additional"
-      ? "/ajeer/add-verify.html"
-      : "/ajeer/verify.html";
-    const url = new URL(page, qrBase);
+    const url = new URL(qrBase);
 
     url.searchParams.set("id", currentContract.id);
 
