@@ -1,0 +1,28 @@
+
+node_modules/
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+.env
+
+# Local backups must never be committed or published
+*.bak*
+*.backup*
+*~
+
+# Local tooling and pre-fix copies
+.claude/
+server.js.before_security_fix_*
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+dist/
+build/
+uploads/
+shared/js/config.js
